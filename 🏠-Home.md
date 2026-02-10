@@ -6,6 +6,7 @@
 [リンク部屋 🔗](https://github.com/DA-Yoshi-KYO/BaseProject/wiki/%E3%83%AA%E3%83%B3%E3%82%AF%E9%83%A8%E5%B1%8B)  
 
 ---
+**メンバー**  
 
 🧠**プランナー**  
 > AP13A 大平理月(リーダー)  
